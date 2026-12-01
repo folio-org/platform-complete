@@ -7,7 +7,7 @@ module.exports = {
     showPerms: false,
     preserveConsole: true,
     useSecureTokens: true,
-    aboutInstallVersion: 'Sunflower on Okapi CSP 10',
+    aboutInstallVersion: 'Sunflower on Okapi CSP 11',
   },
   modules: {
     '@folio/acquisition-units': {},
